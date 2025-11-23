@@ -1,0 +1,46 @@
+# Audio output directories
+audio_openai_chapters/
+output/
+output_dual/
+temp/
+temp_chunks/
+temp_dual/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio files (keep sample if needed, but ignore generated ones)
+*.mp3
+!openai_female_sample.mp3
+
+# Temporary files
+*.tmp
+*.bak
+
